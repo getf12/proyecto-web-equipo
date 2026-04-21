@@ -1,0 +1,128 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+}
+
+/* NAVBAR */
+.navbar{
+height:90px;
+background:#111;
+
+display:flex;
+align-items:center;
+justify-content:space-between;
+
+padding:0 60px;
+
+gap:30px;
+
+border-bottom:1px solid #2a2a2a;
+}
+
+/* LOGO */
+.logo{
+color:white;
+
+font-size:30px;
+font-weight:700;
+
+white-space:nowrap;
+}
+
+/* BUSCADOR */
+.search-box{
+display:flex;
+align-items:center;
+
+width:420px;
+min-width:320px;
+
+height:46px;
+
+background:white;
+
+border-radius:30px;
+
+overflow:hidden;
+
+border:1px solid #ddd;
+}
+
+.search-box input{
+width:100%;
+
+border:none;
+outline:none;
+
+padding:0 18px;
+
+font-size:15px;
+}
+
+.search-box button{
+border:none;
+
+height:100%;
+
+padding:0 24px;
+
+background:#ff5a1f;
+
+color:white;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.3s;
+}
+
+.search-box button:hover{
+background:#e14a13;
+}
+
+/* MENÚ */
+.nav-menu{
+display:flex;
+align-items:center;
+
+list-style:none;
+
+gap:22px;
+
+white-space:nowrap;
+}
+
+.nav-menu a{
+text-decoration:none;
+
+color:#ddd;
+
+font-size:16px;
+font-weight:500;
+
+transition:.3s;
+}
+
+.nav-menu a:hover{
+color:#ff5a1f;
+}
+
+/* LOGIN */
+.login{
+border:1px solid white;
+
+padding:10px 20px;
+
+border-radius:25px;
+}
+
+.login:hover{
+background:white;
+color:#111 !important;
+}
