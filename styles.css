@@ -126,3 +126,139 @@ border-radius:25px;
 background:white;
 color:#111 !important;
 }
+
+
+/* MAIN */
+main{
+flex:1;
+}
+
+/* HERO */
+.hero{
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+padding:90px 80px;
+
+background:#f7f7f7;
+}
+
+.hero-content{
+max-width:550px;
+}
+
+.hero-content h1{
+font-size:58px;
+line-height:1.2;
+
+color:#111;
+
+margin-bottom:25px;
+}
+
+.hero-content p{
+font-size:20px;
+
+line-height:1.7;
+
+color:#555;
+
+margin-bottom:35px;
+}
+
+/* Botones */
+.hero-buttons{
+display:flex;
+gap:20px;
+}
+
+.btn-primary{
+text-decoration:none;
+
+background:#ff5a1f;
+color:white;
+
+padding:15px 30px;
+
+border-radius:30px;
+
+font-weight:600;
+}
+
+.btn-secondary{
+text-decoration:none;
+
+border:2px solid #111;
+
+color:#111;
+
+padding:15px 30px;
+
+border-radius:30px;
+}
+
+/* Imagen */
+.hero-image img{
+width:650px;
+
+border-radius:20px;
+
+box-shadow:0 10px 30px rgba(0,0,0,.18);
+}
+
+/* DESTACADOS */
+.featured-cars{
+padding:80px;
+}
+
+.featured-cars h2{
+font-size:42px;
+
+margin-bottom:50px;
+
+text-align:center;
+}
+
+.cars-grid{
+display:flex;
+
+gap:30px;
+
+justify-content:center;
+}
+
+.car-card{
+background:white;
+
+width:350px;
+
+border-radius:18px;
+
+overflow:hidden;
+
+box-shadow:0 6px 20px rgba(0,0,0,.1);
+}
+
+.car-card img{
+width:100%;
+height:220px;
+
+object-fit:cover;
+}
+
+.car-card h3{
+font-size:26px;
+
+padding:25px 25px 10px;
+}
+
+.car-card p{
+padding:0 25px 30px;
+
+font-size:20px;
+
+font-weight:bold;
+
+color:#ff5a1f;
+}
